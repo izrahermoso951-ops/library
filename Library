@@ -1,0 +1,15 @@
+<div class="library-card">
+  <div class="card-image">
+    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=400" alt="Book Cover">
+    <span class="badge available">Available</span>
+  </div>
+  <div class="card-content">
+    <p class="category">Fiction</p>
+    <h3 class="book-title">The Midnight Library</h3>
+    <p class="author">by Matt Haig</p>
+    <div class="card-footer">
+      <button class="btn-reserve">Reserve Now</button>
+      <button class="btn-icon">♥</button>
+    </div>
+  </div>
+</div>
